@@ -7,7 +7,13 @@ authors = [
     { name = "archana3906", email = "archana3906a@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "datasets>=5.2.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "pydantic>=2.14.4",
+    "scikit-learn>=1.9.1",
+]
 
 [project.scripts]
 confidence-aware-classifier = "confidence_aware_classifier:main"
